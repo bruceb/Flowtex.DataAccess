@@ -385,4 +385,4 @@ We welcome contributions! Please see our contributing guidelines for details on 
 
 ## License
 
-This project is licensed under the GNU General Public License v3.0 (GPL-3.0) - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. Versions 1.1.0 and earlier were published under GPL-3.0.
